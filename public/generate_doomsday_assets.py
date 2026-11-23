@@ -5,6 +5,8 @@ import random
 import urllib.request
 from datetime import datetime
 
+import utils.transport
+import utils.session
 random.seed(2027)
 
 # ---------------------------------------------------------
